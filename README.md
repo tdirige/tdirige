@@ -1,13 +1,6 @@
-### TEST
-## TEST
-# TEST
+![image](https://github.com/user-attachments/assets/ecf9de3a-b25e-4a15-b298-1ccb7e4508d0)
 
-Unbolded - **Bolded**
-Unitalicized - *Italicized*
-Unbolded & Unitalicized - ***Bolded & Italicized***
-Not Using Strikethrough - ~Using Strikethrough~
-[Link](https://www.basketball-reference.com/players/j/jamesle01.html) - Lebron James Link
-
+Undergrad at UCI, majoring in **Business** with a growing interest in *Tech*.
 
 <!--
 **tdirige/tdirige** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
