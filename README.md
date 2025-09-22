@@ -1,5 +1,7 @@
 ![image](https://github.com/user-attachments/assets/ecf9de3a-b25e-4a15-b298-1ccb7e4508d0)
 
+Hi, I'm Thaddeus
+
 Undergrad at UCI, majoring in **Business** with a growing interest in *Tech*.
 
 <!--
